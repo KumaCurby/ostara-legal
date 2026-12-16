@@ -542,6 +542,35 @@ function mobiliteGod(panneau, onglet, options) {
     onglet.type = 'button';
     onglet.setAttribute('aria-label', options.nom || 'Restaurer le mode God');
     onglet.setAttribute('aria-haspopup', 'dialog');
+    // Après un balayage, un navigateur tactile peut omettre le clic synthétique.
+    // Une fin de contact stable suffit. Annuler le clic de compatibilité après restauration.
+    let contact;
+    let consomme = false;
+    const toucher = (e) => {
+        consomme = false;
+        contact = cote && e.isPrimary && e.pointerType === 'touch' && e.button === 0
+            ? { id: e.pointerId, x: e.clientX, y: e.clientY } : undefined;
+    };
+    const relacherOnglet = (e) => {
+        if (!contact || contact.id !== e.pointerId)
+            return;
+        const bref = Math.hypot(e.clientX - contact.x, e.clientY - contact.y) <= 12;
+        contact = undefined;
+        if (bref && cote) {
+            consomme = true;
+            restaurer();
+        }
+    };
+    const terminerOnglet = (e) => {
+        if (consomme && e.cancelable)
+            e.preventDefault();
+        consomme = false;
+    };
+    const interrompreOnglet = () => { contact = undefined; consomme = false; };
+    onglet.addEventListener('pointerdown', toucher);
+    onglet.addEventListener('pointercancel', interrompreOnglet);
+    onglet.addEventListener('pointerup', relacherOnglet);
+    onglet.addEventListener('touchend', terminerOnglet, { passive: false });
     onglet.addEventListener('click', restaurer);
     panneau.addEventListener('pointerdown', prendre);
     panneau.addEventListener('pointermove', bouger);
@@ -558,6 +587,10 @@ function mobiliteGod(panneau, onglet, options) {
     return { reprendre, reinitialiser, ajuster, get reduit() { return !!cote; }, detruire() {
             reinitialiser();
             observer?.disconnect();
+            onglet.removeEventListener('pointerdown', toucher);
+            onglet.removeEventListener('pointercancel', interrompreOnglet);
+            onglet.removeEventListener('pointerup', relacherOnglet);
+            onglet.removeEventListener('touchend', terminerOnglet);
             onglet.removeEventListener('click', restaurer);
             panneau.removeEventListener('pointerdown', prendre);
             panneau.removeEventListener('pointermove', bouger);
