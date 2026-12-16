@@ -34,6 +34,7 @@
   dessin.textContent = ":host{all:initial}\n*{box-sizing:border-box}\ndialog{color:var(--texte);background:var(--fond);font:500 14px/1.35 var(--police);position:fixed;inset:0;width:min(648px,96vw);max-width:100%;height:fit-content;max-height:min(94dvh,850px);padding:0;margin:auto;overflow:hidden;border:0;border-radius:var(--rayon);box-shadow:0 12px 64px rgb(0 0 0 / 22%);overscroll-behavior:contain}\ndialog::backdrop{background:rgb(0 0 0 / 43%)}\ndialog[open]{display:flex}\nbutton,input,textarea,select{font:inherit;color:inherit;min-width:0}\nbutton,h2,.ligne{display:flex;align-items:center;gap:8px}\nbutton{border:1px solid var(--trait);background:transparent;justify-content:center;cursor:pointer;padding:9px 12px;min-height:42px;border-radius:var(--petit);font-weight:650;line-height:1.25}\nbutton:hover{border-color:var(--ac)}\n:focus-visible{outline:2px solid currentColor;outline-offset:2px}\nsvg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;flex:none}\naside{display:flex;flex-direction:column;background:var(--rail);color:var(--sur-rail);flex:0 0 174px;padding:24px 12px 15px;overflow:auto;gap:26px}\nh2{font-family:var(--titre);font-size:22px;font-weight:750;margin:0;letter-spacing:-.04em}\nh2 svg{color:var(--ac);width:23px;height:23px}\naside h2{font-size:18px;padding:4px 8px;gap:11px}\naside h2 svg{color:var(--ornement)}\naside button,footer button{border:0;justify-content:flex-start;gap:10px;min-height:44px}\naside button:hover{background:color-mix(in srgb,var(--sur-rail) 9%,transparent)}\naside button[aria-pressed=true]{background:var(--actif);color:var(--sur-actif)}\naside .sortir{margin-top:auto}\nnav{display:grid;gap:6px}\nsection{min-width:0;flex:1;display:flex;flex-direction:column;min-height:0}\n.atelier section{min-height:min(489px,94dvh)}\n.ligne{justify-content:space-between}\nheader{padding:18px 22px 10px;flex:none}\n.fermer{border-radius:50%;background:var(--pale);color:var(--dim);border:0;width:38px;min-height:38px}\n.contenu{display:grid;align-content:start;grid-template-columns:minmax(0,1fr);grid-auto-rows:max-content;gap:15px;overflow:auto;overscroll-behavior:contain;min-height:0;padding:8px 22px 22px;scrollbar-width:thin}\nlabel{display:grid;gap:6px;font-weight:650;font-size:13px;min-width:0}\nselect,textarea{width:100%;height:44px;font-size:14px;padding:10px 12px;border-radius:var(--petit);border:1px solid var(--trait);background:var(--fond);font-weight:500}\ntextarea{height:auto;min-height:54px;max-height:184px;resize:vertical;font:14px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}\n.solution{background:var(--pale);color:var(--sur-pale);resize:none}\n.reglage{grid-template-columns:1fr auto}\noutput{color:var(--ac);font:600 13px ui-monospace,monospace}\ninput{width:100%;margin:0;accent-color:var(--ac);grid-column:1/-1}\n.apercu{display:flex;justify-content:space-between;align-items:center;min-height:94px;padding:14px 18px;gap:9px;border:1px solid var(--trait)}\n.apercu small{display:block;color:var(--ac);font:750 11px var(--police);letter-spacing:.08em;text-transform:uppercase}\n.apercu strong{display:block;letter-spacing:-.035em;overflow-wrap:anywhere;margin-top:5px}\n.touches{display:flex;flex:none;padding-right:4px}\n.touches b{display:grid;place-items:center;background:var(--ac);color:var(--inverse);font:700 19px ui-monospace,monospace;border-radius:10px;width:42px;height:41px;box-shadow:0 4px 0 color-mix(in srgb,var(--ac) 75%,#000);transform:rotate(12deg)}\n.touches b:first-child{background:var(--rail);color:var(--sur-rail);transform:rotate(-13deg) translateY(-4px);box-shadow:0 4px 0 color-mix(in srgb,var(--rail) 75%,black)}\n.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}\n.themes button{flex-direction:column-reverse;gap:6px;font-size:12px;padding:9px 0;color:var(--dim)}\n.themes button[aria-pressed=true]{color:var(--ac);border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--fond));font-weight:750}\ni{width:40px;height:13px;border-radius:4px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--texte) 20%,transparent)}\n.actions{flex-wrap:wrap}\n.actions button,.raccourcis button{flex:auto}\n.principal{background:var(--ac);border-color:transparent;color:var(--inverse)}\n.copier{color:var(--ac)}\np{font-size:13px;line-height:1.45;margin:0;color:var(--dim)}\np:empty{display:none}\n.interrupteur{width:48px;min-height:44px;border:0;padding:0;isolation:isolate;position:relative}\n.interrupteur:before,.interrupteur:after{content:'';position:absolute;border-radius:24px}\n.interrupteur:before{inset:8px 0;background:var(--dim)}\n.interrupteur:after{top:11px;left:3px;width:22px;height:22px;background:var(--fond)}\n.interrupteur[aria-checked=true]:before{background:var(--ac)}\n.interrupteur[aria-checked=true]:after{left:23px;background:var(--inverse)}\n.volet[open]{width:min(100%,540px);top:calc(var(--haut,0px) + var(--vh,100dvh));bottom:auto;transform:translateY(-100%);margin:0 auto;border-radius:var(--rayon) var(--rayon) 0 0;max-height:calc(var(--vh,100dvh) - 12px - env(safe-area-inset-top));padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);flex-direction:column}\n.volet:before{content:'';display:block;width:40px;height:4px;flex:none;border-radius:3px;margin:10px auto 0;background:color-mix(in srgb,var(--dim) 35%,var(--fond))}\n.volet section{flex:auto}\n.volet header{padding:7px 17px 5px}\n.volet .contenu{padding:6px 17px 13px;gap:12px}\n.volet button{min-height:44px}\n.volet .fermer{width:44px}\n.volet .solution{background:var(--rail);color:var(--sur-rail)}\n.volet select,.volet textarea{font-size:16px}\n.volet input{height:34px}\n.raccourcis button{background:var(--pale)}\n.raccourcis svg{color:var(--ac)}\nfooter{margin:0 16px;padding:4px 0 6px;flex:none;border-top:1px solid var(--trait);color:var(--dim)}\nfooter button{padding-inline:0}\nfooter .sortir{margin-left:auto}\n@media(max-width:405px){.actions button,.raccourcis button{padding-inline:8px;font-size:13px}.touches b{width:32px;height:34px}.themes button{font-size:11px}.volet .contenu{padding-inline:13px}}\n@media(max-width:350px){.themes{grid-template-columns:1fr 1fr}.actions button{flex:1 1 36%}.principal svg{display:none}}\n@media(prefers-reduced-motion:no-preference){.volet[open]{animation:monter .18s ease-out}@keyframes monter{from{transform:translateY(calc(-100% + 28px))}}}\n\naside{border-inline-end:1px solid var(--trait)}\n.apercu{background:var(--pale);color:var(--sur-pale)}\n.apercu strong{font-family:var(--titre)}\n.raccourcis button{color:var(--sur-pale)}\naside button:focus-visible{outline-color:var(--sur-rail)}\n"
   const fenetre = document.createElement('dialog')
   fenetre.setAttribute('aria-label','Mode God · '+projet.nom)
+  dessin.textContent+="\ndialog[open][data-god-mobile]{\n  position:fixed;inset:auto;left:var(--god-x);top:var(--god-y);margin:0;\n  transform:none;animation:none;border-radius:var(--rayon)\n}\nheader,aside h2,.poignee{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}\nheader:active,aside h2:active,.poignee:active{cursor:grabbing}\n.volet:before{display:none}\n.volet .poignee{height:20px;display:grid;place-items:center;flex:none}\n.volet .poignee:before{content:'';height:4px;width:44px;background:var(--ac);border-radius:8px}\n.languette:not([hidden]){display:flex;position:fixed;z-index:2147483647;width:46px;height:68px;padding:0;\n  color:var(--inverse);background:var(--ac);border:1px solid var(--trait);font:700 13px var(--police);\n  border-radius:0 16px 16px 0;box-shadow:0 4px 18px rgb(0 0 0 / 24%);touch-action:manipulation}\n.languette[hidden]{display:none}\n.languette[data-bord=droite]{border-radius:16px 0 0 16px}\n.languette svg{width:24px;height:24px}\n.languette:focus-visible{outline-offset:-5px}\n"
   ombre.append(dessin,fenetre)
   const sel = '[data-mode-god-logo],[data-mode-god-name],[data-role="logo"],[data-role="marque"],[data-app-logo],[data-app-name],.brand,.logo,.wordmark,.dg-brand,.nav-logo,.app-logo,.app-brand,.brand-name,.brand-title,.site-logo,.site-title,.app-name,.logo-text,.oox-marque,[class^="brand_"],[class^="logo_"],[class*="__brand"],[class*="__logo"],[class*="_brand_"],[class*="_logo_"],header img[alt*="logo" i],header svg[aria-label*="logo" i]'+(projet.logo?', '+projet.logo:'')
   const normaliser=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'')
@@ -150,6 +151,7 @@
     ecrire('dim',lisible(melange(texte,fond,.26),fond))
     ecrire('trait',melange(fond,texte,.21))
     ecrire('ac',ac);ecrire('inverse',encre(ac,noir,blanc))
+    for(const k of ['ac','inverse','trait'])languette.style.setProperty('--'+k,fenetre.style.getPropertyValue('--'+k))
     ecrire('rail',rail);ecrire('sur-rail',lisible(texte,rail))
     ecrire('actif',actif);ecrire('sur-actif',encre(actif,noir,blanc))
     ecrire('sur-pale',lisible(texte,pale))
@@ -360,6 +362,7 @@
       }
       bouton(cote,'Quitter',quitter,'sortir','quitter')
     }
+    if(mobile)bloc('div',fenetre,null,'poignee').setAttribute('aria-hidden','true')
     const espace=bloc('section',fenetre)
     const titre=bloc('header',espace,null,'ligne')
     const h=bloc('h2',titre,mobile&&id==='reponses'?'Mode God':noms[id])
@@ -379,6 +382,211 @@
     harmoniser(brouillon)
     if(fenetre.open)x.focus({preventScroll:true})
   }
+/** Jauge superposée, indépendante de la mise en page de la marque. */
+function jaugeGod(cible, couleur, duree = 3000, parent = document.body) {
+    const cadre = document.createElement('span');
+    const barre = document.createElement('span');
+    cadre.setAttribute('aria-hidden', 'true');
+    cadre.dataset.godJauge = '';
+    cadre.style.cssText = 'all:initial;position:fixed;display:block;height:4px;box-sizing:border-box;overflow:hidden;border-radius:4px;pointer-events:none;z-index:2147483647;box-shadow:0 0 0 1px rgb(255 255 255/.68),0 1px 5px rgb(0 0 0/.36);background:rgb(120 120 120/.25)';
+    barre.style.cssText = 'all:initial;display:block;width:100%;height:100%;border-radius:4px;transform-origin:left;transform:scaleX(0)';
+    barre.style.backgroundColor = couleur || getComputedStyle(cible).color;
+    cadre.style.backgroundColor = 'color-mix(in srgb,' + barre.style.backgroundColor + ' 12%, rgb(128 128 128 / .18))';
+    cadre.append(barre);
+    parent.append(cadre);
+    const depart = performance.now();
+    let id = 0;
+    function suivre() {
+        if (!cible.isConnected) {
+            cadre.remove();
+            return;
+        }
+        const b = cible.getBoundingClientRect();
+        const vue = window.visualViewport;
+        const haut = (vue?.offsetTop ?? 0) + (vue?.height || window.innerHeight);
+        cadre.style.left = b.left + 'px';
+        cadre.style.top = Math.min(haut - 6, b.bottom + 3) + 'px';
+        cadre.style.width = b.width + 'px';
+        const fraction = Math.min(1, Math.max(0, (performance.now() - depart) / duree));
+        barre.style.transform = 'scaleX(' + fraction + ')';
+        if (fraction < 1 && window.requestAnimationFrame)
+            id = window.requestAnimationFrame(suivre);
+    }
+    suivre();
+    return () => { if (id)
+        window.cancelAnimationFrame(id); cadre.remove(); };
+}
+/** Le panneau reste monté. Seuls son cadre modal et la capture clavier sont relâchés. */
+function mobiliteGod(panneau, onglet, options) {
+    let position;
+    let cote;
+    let niveau = .5;
+    let geste;
+    const limite = (x, debut, fin) => Math.max(debut, Math.min(fin, x));
+    const point = (e) => ({ x: e.clientX, y: e.clientY, t: e.timeStamp });
+    const ecran = () => {
+        const v = window.visualViewport;
+        const x = v?.offsetLeft || 0, y = v?.offsetTop || 0;
+        return { x, y, w: v?.width || window.innerWidth, h: v?.height || window.innerHeight };
+    };
+    function placer(x, y) {
+        panneau.setAttribute('data-god-mobile', '');
+        panneau.style.setProperty('--god-x', x + 'px');
+        panneau.style.setProperty('--god-y', y + 'px');
+    }
+    function ajuster() {
+        if (geste?.actif)
+            return;
+        const v = ecran();
+        if (cote) {
+            onglet.style.left = cote === 'gauche' ? 'calc(' + v.x + 'px + env(safe-area-inset-left, 0px))' : 'auto';
+            onglet.style.right = cote === 'droite' ? 'calc(' + Math.max(0, window.innerWidth - v.x - v.w) + 'px + env(safe-area-inset-right, 0px))' : 'auto';
+            onglet.style.top = limite(v.y + v.h * niveau - 34, v.y + 10, v.y + v.h - 78) + 'px';
+            return;
+        }
+        if (!position || !panneau.getClientRects().length)
+            return;
+        const b = panneau.getBoundingClientRect();
+        placer(limite(position.x, v.x, v.x + v.w - b.width), limite(position.y, v.y, v.y + v.h - b.height));
+    }
+    function annuler() {
+        const ancien = geste;
+        geste = undefined;
+        if (ancien && panneau.hasPointerCapture?.(ancien.id))
+            panneau.releasePointerCapture(ancien.id);
+        if (ancien?.actif)
+            ajuster();
+    }
+    function prendre(e) {
+        if (geste || cote || e.button !== 0 || e.isPrimary === false || !(e.target instanceof Element))
+            return;
+        if (e.target.closest('button,a,input,select,textarea,label,[contenteditable=true],[role=button],[role=slider]'))
+            return;
+        if (!e.target.closest(options.poignees))
+            return;
+        const debut = point(e);
+        geste = { id: e.pointerId, debut, rect: panneau.getBoundingClientRect(), points: [debut], actif: false };
+        try {
+            panneau.setPointerCapture(e.pointerId);
+        }
+        catch { /* Pointeur déjà relâché. */ }
+        e.preventDefault();
+    }
+    function bouger(e) {
+        const g = geste;
+        if (!g || g.id !== e.pointerId)
+            return;
+        const p = point(e);
+        const dx = p.x - g.debut.x, dy = p.y - g.debut.y;
+        if (!g.actif && Math.hypot(dx, dy) < 6)
+            return;
+        if (!g.actif) {
+            g.actif = true;
+            position = { x: g.rect.left, y: g.rect.top };
+        }
+        g.points.push(p);
+        while (g.points.length > 2 && p.t - g.points[1].t > 110)
+            g.points.shift();
+        const v = ecran(), x = g.rect.x + dx, y = limite(g.rect.y + dy, v.y, v.y + v.h - g.rect.height);
+        placer(limite(x, v.x - g.rect.width * .55, v.x + v.w - g.rect.width * .45), y);
+        return { p, x, y, v };
+    }
+    function relacher(e) {
+        const g = geste;
+        if (!g || g.id !== e.pointerId)
+            return;
+        const fin = bouger(e);
+        geste = undefined;
+        if (!fin)
+            return;
+        const { p, x, y, v } = fin, w = g.rect.width;
+        const a = g.points.find(q => p.t - q.t <= 140) || p;
+        const dx = p.x - a.x, dy = p.y - a.y, d = Math.hypot(dx, dy);
+        const rapide = d >= 40 && d / Math.max(16, p.t - a.t) >= .85;
+        const bord = Math.min(100, w * .23);
+        if (rapide)
+            cote = Math.abs(dx) > Math.abs(dy) ? (dx < 0 ? 'gauche' : 'droite') : (x + w / 2 < v.x + v.w / 2 ? 'gauche' : 'droite');
+        else if (x < v.x - bord)
+            cote = 'gauche';
+        else if (x + w > v.x + v.w + bord)
+            cote = 'droite';
+        if (cote) {
+            niveau = limite((y + g.rect.height / 2 - v.y) / v.h, 0, 1);
+            onglet.dataset.bord = cote;
+            onglet.hidden = false;
+            ajuster();
+            options.reduire(cote);
+        }
+        else {
+            position = { x: limite(x, v.x, v.x + v.w - w), y };
+            ajuster();
+        }
+    }
+    const restaurer = () => { if (cote)
+        options.restaurer(); };
+    const reprendre = () => {
+        cote = undefined;
+        onglet.hidden = true;
+        ajuster();
+    };
+    const reinitialiser = () => {
+        annuler();
+        cote = undefined;
+        position = undefined;
+        onglet.hidden = true;
+        panneau.removeAttribute('data-god-mobile');
+        panneau.style.removeProperty('--god-x');
+        panneau.style.removeProperty('--god-y');
+    };
+    onglet.hidden = true;
+    onglet.type = 'button';
+    onglet.setAttribute('aria-label', options.nom || 'Restaurer le mode God');
+    onglet.setAttribute('aria-haspopup', 'dialog');
+    onglet.addEventListener('click', restaurer);
+    panneau.addEventListener('pointerdown', prendre);
+    panneau.addEventListener('pointermove', bouger);
+    panneau.addEventListener('pointerup', relacher);
+    panneau.addEventListener('pointercancel', annuler);
+    panneau.addEventListener('lostpointercapture', annuler);
+    window.addEventListener('blur', annuler);
+    window.addEventListener('resize', ajuster);
+    const vue = window.visualViewport;
+    vue?.addEventListener('resize', ajuster);
+    vue?.addEventListener('scroll', ajuster);
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(ajuster);
+    observer?.observe(panneau);
+    return { reprendre, reinitialiser, ajuster, get reduit() { return !!cote; }, detruire() {
+            reinitialiser();
+            observer?.disconnect();
+            onglet.removeEventListener('click', restaurer);
+            panneau.removeEventListener('pointerdown', prendre);
+            panneau.removeEventListener('pointermove', bouger);
+            panneau.removeEventListener('pointerup', relacher);
+            panneau.removeEventListener('pointercancel', annuler);
+            panneau.removeEventListener('lostpointercapture', annuler);
+            window.removeEventListener('blur', annuler);
+            window.removeEventListener('resize', ajuster);
+            vue?.removeEventListener('resize', ajuster);
+            vue?.removeEventListener('scroll', ajuster);
+        } };
+}
+
+  const languette=document.createElement('button')
+  languette.className='languette'
+  icone(languette,'couronne')
+  ombre.append(languette)
+  const mouvement=mobiliteGod(fenetre,languette,{
+    poignees:'header,aside h2,.poignee',
+    reduire(){
+      veille.disconnect()
+      cancelAnimationFrame(attenteTheme)
+      fenetre.close()
+      if(retour?.isConnected)retour.focus?.({preventScroll:true})
+      window.dispatchEvent(new CustomEvent('mode-god:fermeture'))
+    },
+    restaurer:ouvrir
+  })
+  let retirerJauge
   function ouvrir() {
     if(fenetre.open)return
     retour=document.activeElement
@@ -387,6 +595,14 @@
     ouverture=Date.now()
     if(!autorisation) { autorisation=true;essai=local&&!!pont.actif?.();declencheur=essai }
     if(local) pont.pause?.()
+    if(mouvement.reduit){
+      if(fenetre.classList.contains('volet')!==compact())afficher(page)
+      fenetre.showModal()
+      mouvement.reprendre()
+      fenetre.querySelector('.fermer').focus({preventScroll:true})
+      window.dispatchEvent(new CustomEvent('mode-god:ouverture'))
+      return
+    }
     const index=local ? pont.courant?.() : null
     if(Number.isInteger(index)&&index>=0)choix=index
     afficher(compact()||index>=0&&index!=null?'reponses':'interface')
@@ -395,7 +611,8 @@
     window.dispatchEvent(new CustomEvent('mode-god:ouverture'))
   }
   function fermer(){
-    if(!fenetre.open)return
+    if(!fenetre.open&&!mouvement.reduit)return
+    mouvement.reinitialiser()
     brouillon={...garde};appliquer(garde)
     veille.disconnect()
     cancelAnimationFrame(attenteTheme)
@@ -416,7 +633,7 @@
     finally {transmettre=false}
   }
 const seuil=3000
-  const annuler=()=>{clearTimeout(minuterie);geste=null}
+  const annuler=()=>{clearTimeout(minuterie);retirerJauge?.();retirerJauge=null;geste=null}
   function raccourci(e) {
     if(transmettre)return
     if(!fenetre.open&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&(e.key==='Enter'||e.key===' ')&&e.target?.matches?.('[data-mode-god-name][role="button"]')){
@@ -434,7 +651,7 @@ const seuil=3000
   }
   fenetre.oncancel=e=>{e.preventDefault();fermer()}
   fenetre.onclick=e=>{
-    if(e.target!==fenetre||Date.now()-ouverture<300)return
+    if(!fenetre.open||e.target!==fenetre||Date.now()-ouverture<300)return
     const b=fenetre.getBoundingClientRect()
     if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)fermer()
   }
@@ -448,8 +665,12 @@ const seuil=3000
     annuler()
     retenir=false
     if(fenetre.open||e.isPrimary===false||e.button!==0)return
-    const cible=marque(e.target)
-    if(!cible)return
+    const marqueVue=marque(e.target)
+    if(!marqueVue)return
+    const commande=marqueVue.closest('button,a,[role=button]')
+    const cible=commande&&commande.matches(sel)?commande:marqueVue
+    const t=paletteDuSite()
+    retirerJauge=jaugeGod(cible,couleur(lisible(t.accent,t.fond,3)),seuil,ombre)
     geste={x:e.clientX,y:e.clientY,id:e.pointerId,instant:e.timeStamp,cible}
     minuterie=setTimeout(declencher,seuil)
   }
@@ -505,6 +726,7 @@ const seuil=3000
   function adapter(){
     const vue=window.visualViewport
     rafraichir()
+    mouvement.ajuster()
     if(vue){fenetre.style.setProperty('--vh',vue.height+'px');fenetre.style.setProperty('--haut',vue.offsetTop+'px')}
     if(fenetre.open&&fenetre.classList.contains('volet')!==compact())afficher(page)
   }
